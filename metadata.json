@@ -1,0 +1,7 @@
+{
+  "name": "CalorieSnap",
+  "description": "An application to estimate the caloric and macronutrient content of a food item from a photo. Simply upload an image or use your camera to get an instant nutritional analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
